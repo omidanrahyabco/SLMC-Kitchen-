@@ -1,0 +1,9 @@
+{
+  "appId": "com.icps.slmc.workbench",
+  "appName": "SLMC Workbench",
+  "webDir": "www",
+  "bundledWebRuntime": false,
+  "android": {
+    "backgroundColor": "#0b1120"
+  }
+}
