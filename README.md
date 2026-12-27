@@ -1,6 +1,6 @@
 # SLMC Coating Kitchen Workbench v5
 
-Offline industrial formulation desktop and mobile application for the Selloloz Pushesh Sepahan (`ICPS`) `2,450 mm` coated board and carton line.
+Offline industrial formulation desktop and mobile application for the Celloloz Pooshesh Sepahan (`ICPS`) `2,450 mm` coated board and carton line.
 
 ## Highlights
 - **Unified Preset Library:** Single catalog supporting both **Full-Paper Grades** (`CO1–CO5` multi-layer stacks) and **Single-Layer Formulations** (`CO1–CO5` stations) with instant type filters, search, duplicate, edit, and delete.
